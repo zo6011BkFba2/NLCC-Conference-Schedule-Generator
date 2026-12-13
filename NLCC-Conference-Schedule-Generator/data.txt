@@ -1,0 +1,17 @@
+Name: Building an Accessible Conference Schedule
+Day: Friday
+Time: 9:00 AM
+Room: Auditorium A
+Presenters: Ada Lovelace, Grace Hopper
+Institution: Analytical Society
+Description: A sample presentation demonstrating the conference schedule data model.
+Track: Technology
+
+Name: Inclusive Teaching Practices
+Day: Saturday
+Time: 10:30 AM
+Room: Classroom B
+Presenters: Katherine Johnson
+Institution: STEM Education Institute
+Description: Practical strategies for inclusive and engaging instruction.
+Track: Education

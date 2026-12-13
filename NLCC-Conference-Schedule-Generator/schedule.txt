@@ -1,0 +1,11 @@
+Generated Conference Schedule
+=============================
+Friday 9:00 AM | Auditorium A | Building an Accessible Conference Schedule
+  Presenter: Ada Lovelace (Analytical Society)
+  Presenter: Grace Hopper (Analytical Society)
+  Description: A sample presentation demonstrating the conference schedule data model.
+
+Saturday 9:00 AM | Classroom B | Inclusive Teaching Practices
+  Presenter: Katherine Johnson (STEM Education Institute)
+  Description: Practical strategies for inclusive and engaging instruction.
+
