@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="NLCC-Conference-Schedule-Generator/NLCC-Conference-Schedule-Generator.vcxproj" />
+</Solution>
